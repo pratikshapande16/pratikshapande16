@@ -1,13 +1,11 @@
 # 💫 Hi 👋, I'm Pratiksha Pande
+Final-year B.Tech student in Electrical Engineering with an interest in Data Analytics and Software Development. Familiar with
+Python, SQL, C++ and DBMS, with hands-on experience in data analysis, dashboard development and database-based
+projects. Strong analytical and problem-solving skills with a willingness to learn new technologies.
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pratikshapande54) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/pratiksha-pande06) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pratikshapande16@gmail.com) 
 
-<!-- Snake Game Repo View -->
-
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
 
 
 # 💻 Tech Stack:
